@@ -1,19 +1,21 @@
 Welcome to the CISC1122-FisherFrogger wiki!
 
-Collision: ----------------Collision Branch
-Caitlyn, Ed, Collin
+Here is the list of things that need to be done:
 
-Safe areas on the grid:-----Safe Area Branch
-Bogdon, Bridget, Jake
+Images
+-road
+-water
+-cars
+-truck
+-log 
+-player
+(I believe these were created last class but I don't know where they are.)
 
-Graphics and Moving Objects:---Graphics Branch
-Philip, Josh, Eric
+To implement:
+Drowning in water
+Win state (filling one desk and filling them all)
+Player lives
+Timer
+Handle screen resize correctly (currently the right side green ends up covering the game play when adjusted.)
 
-Improve the student Movement:----Movement Branch
-Tristan, Christian, Joe
-
-Making Doors I guess?------------Door Branch
-J.M.Esh, B, Brenden
-
-
-Later we will need to work on moving with logs. (Breaks grid layout)
+I may have missed some of these hiding on a different Git branch. Anything else I haven't added?
